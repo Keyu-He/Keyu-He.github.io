@@ -57,8 +57,8 @@
     {
       "name": "Exploring Multi-Player Social Games as Verifiable Training Grounds for Large Language Models",
       "author": "Keyu He, Michael Li, Jiarui Liu, Mingqian Zheng, Koichi Onoue, Tongshuang Wu, Maarten Sap",
-      "publisher": "3rd Social Simulation with LLMs Workshop @ AAAI 2027 (non-archival)",
-      "releaseDate": "2026-11",
+      "publisher": "3rd Social Simulation with LLMs Workshop @ AAAI 2027",
+      "releaseDate": "2027-02",
       "summary": "Training Qwen3 models with RLVR on the rule-decided outcomes of three hidden-role social games beats prompting and SFT, and the gains carry over to held-out games, unseen opponents, and a 17-game leaderboard.",
       "url": "https://arxiv.org/pdf/2611.31821"
     },
